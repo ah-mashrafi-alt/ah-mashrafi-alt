@@ -9,7 +9,8 @@ Nothing too serious. Nothing particularly organized. Just a developer figuring t
 
 Expect unfinished experiments, happy accidents, broken things, fixed things, and the occasional beautiful mess.
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/Y62JWSVFK)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/Y62JWSVFK) 
+<br>
 [![Website](https://img.shields.io/badge/Website-ahmashrafi.com-2563EB?logo=googlechrome&logoColor=white)](https://ahmashrafi.com/)
 
 > *Where ideas go to misbehave.*
